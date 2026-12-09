@@ -1,2 +1,2 @@
-172.64.229.4#uouin-电信-55.93mb/s
-2a06:98c1:310f:68:e347:4316:be43:fcbc#uouin-IPV6-0.23mb/s
+104.24.55.243#uouin-电信-5.88mb/s
+2a06:98c1:310d:2350:e8f9:9cda:94bb:e08e#uouin-IPV6-0.29mb/s
